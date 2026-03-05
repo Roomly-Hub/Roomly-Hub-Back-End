@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RoomlyHub.Api/RoomlyHub.Api.csproj" />
+    <Project Path="src/RoomlyHub.Domain/RoomlyHub.Domain.csproj" />
+    <Project Path="src/RoomlyHub.Infrastructure/RoomlyHub.Infrastructure.csproj" />
+  </Folder>
+</Solution>
